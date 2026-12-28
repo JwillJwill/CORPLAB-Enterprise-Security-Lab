@@ -110,3 +110,26 @@ This infrastructure serves as the foundation for subsequent CORPLAB access contr
 ## Project Status
 
 Completed — maintained as an ongoing enterprise simulation environment.
+
+## Technical Evidence
+
+### 1. Windows Server 2022 Administration
+![Server Manager](Screenshots/01-Server-Manager.png)
+
+### 2. Active Directory Configuration
+![Active Directory](Screenshots/01-Active-Directory.png)
+
+### 3. Workstation Organizational Unit
+![Workstations](Screenshots/01-Workstations.png)
+
+### 4. DNS Configuration
+![DNS Manager](Screenshots/01-DNS-Manager.png)
+
+### 5. Workstation Domain Membership
+![Domain Membership](Screenshots/01-Computer-Name.png)
+
+### 6. Domain User Authentication
+![Domain Authentication](Screenshots/01-whoami.png)
+
+### 7. Group Policy Configuration
+![Group Policy](Screenshots/01-GPO.png)

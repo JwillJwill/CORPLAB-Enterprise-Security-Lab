@@ -135,3 +135,30 @@ Completed - Ongoing administrative and security operations.
 All activities were performed within a controlled,
 self-directed enterprise lab environment for educational
 and professional development purposes.
+
+## Technical Evidence
+
+### 1. Security Group Configuration
+![Security Group](Screenshots/02-Security-Group.png)
+
+### 2. Employee Group Membership
+![Employee Membership](Screenshots/02-Employee-Membership.png)
+
+### 3. Advanced Security Audit Policy
+![Audit Policy](Screenshots/02-Audit-Policy.png)
+
+### 4. Event ID 4728 - Group Membership Added
+![Event 4728](Screenshots/02-Event-4728.png)
+
+### 5. Event ID 4729 - Group Membership Removed
+![Event 4729](Screenshots/02-Event-4729.png)
+
+### 6. Event ID 4624 - Successful Authentication
+![Event 4624](Screenshots/02-Event-4624.png)
+
+### 7. Event ID 4771 - Kerberos Authentication Failure
+![Event 4771](Screenshots/02-Event-4771.png)
+
+### 8. Domain Controller Time Synchronization
+![Time Synchronization](Screenshots/02-Time-Synchronization.png)
+
